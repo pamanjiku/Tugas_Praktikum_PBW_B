@@ -1503,3 +1503,143 @@ Aplikasi juga dilengkapi dengan fitur pencarian berdasarkan judul atau nama penu
 
 Melalui praktikum ini, mahasiswa dapat memahami penerapan pengelolaan database, penggunaan query SQL, validasi data, dan pembuatan aplikasi berbasis web.
 
+---
+
+
+## SISTEM PENGELOLAAN DATA BUKU PERPUSTAKAAN
+### Laporan Tugas 06
+### Deskripsi
+Sistem Pengelolaan Data Buku Perpustakaan merupakan aplikasi berbasis web yang dibuat menggunakan PHP dan MySQL. Aplikasi ini digunakan untuk mengelola data buku perpustakaan, mulai dari menambahkan, menampilkan, mengubah, hingga menghapus data buku.
+
+Pada praktikum pertemuan 6, aplikasi dikembangkan dengan menambahkan fitur pengurutan data buku dan pengelolaan kategori buku.
+
+### Teknologi yang Digunakan
+- PHP
+- MySQL
+- HTML
+- CSS
+- XAMPP
+- Visual Studio Code
+
+### Fitur Aplikasi
+
+#### 1. Fitur Utama
+- Menampilkan daftar buku.
+- Menambahkan data buku.
+- Mengubah data buku.
+- Menghapus data buku.
+- Mencari buku berdasarkan judul atau penulis.
+- Validasi stok agar tidak bernilai negatif.
+
+#### 2. Pengembangan Tugas 6
+- **Pengurutan Data Buku:** Mengurutkan daftar buku berdasarkan ID, judul A-Z, judul Z-A, tahun terbit terlama, dan tahun terbit terbaru.
+- **Pengelolaan Kategori Buku:** Menambahkan, menampilkan, mengubah, dan menghapus data kategori buku.
+- **Validasi Penghapusan Kategori:** Sistem memeriksa apakah kategori masih digunakan oleh data buku sebelum mengizinkan penghapusan.
+
+### Struktur File
+
+```text
+perpustakaan/
+├── koneksi.php
+├── index.php
+├── create.php
+├── store.php
+├── edit.php
+├── update.php
+├── delete.php
+├── kategori.php
+├── simpan_kategori.php
+├── edit_kategori.php
+├── update_kategori.php
+├── hapus_kategori.php
+└── style.css
+```
+
+### Penjelasan Bagian Kode
+
+1. **koneksi.php**  
+   Menghubungkan aplikasi PHP dengan database MySQL.
+
+2. **index.php**  
+   Menampilkan daftar buku serta menyediakan fitur pencarian dan pengurutan data.
+
+3. **store.php**  
+   Memproses penambahan data buku ke dalam database dan melakukan validasi input.
+
+4. **update.php**  
+   Memproses perubahan data buku berdasarkan ID buku.
+
+5. **kategori.php**  
+   Menampilkan daftar kategori dan menyediakan halaman pengelolaan kategori buku.
+
+6. **simpan_kategori.php**  
+   Memproses penambahan kategori baru.
+
+7. **edit_kategori.php dan update_kategori.php**  
+   Menampilkan formulir dan memproses perubahan nama kategori.
+
+8. **hapus_kategori.php**  
+   Memproses penghapusan kategori dengan memeriksa apakah kategori masih digunakan oleh data buku.
+
+### Pengembangan yang Dilakukan
+
+#### 1. Pengurutan Data Buku
+Menambahkan pilihan pengurutan agar pengguna dapat melihat daftar buku berdasarkan ID, judul, dan tahun terbit. Fitur pencarian tetap dapat digunakan bersamaan dengan pengurutan.
+
+#### 2. Pengelolaan Kategori Buku
+Menambahkan halaman khusus untuk mengelola kategori buku. Pengguna dapat menambahkan, mengubah, dan menghapus kategori.
+
+Sistem juga melakukan pemeriksaan sebelum penghapusan. Jika kategori masih digunakan oleh data buku, sistem akan menampilkan pesan bahwa kategori tidak dapat dihapus.
+
+**Catatan:** Data kategori disimpan dalam tabel tersendiri. Nilai kategori pada tabel buku masih berupa teks, sehingga perubahan nama kategori belum otomatis mengubah nilai kategori pada data buku yang sudah tersimpan.
+
+### Dokumentasi Tampilan
+
+#### 1. Halaman Utama
+Menampilkan daftar buku yang tersimpan di database.
+
+![Halaman Utama](Tugas05_dan_06/Perpustakaan_Tugas06/halaman-utama(2).png)
+
+#### 2. Pengurutan Data Buku
+Menampilkan pilihan pengurutan berdasarkan judul dan tahun terbit.
+
+![Pengurutan Buku](Tugas05_dan_06/Perpustakaan_Tugas06/pengurutan-buku.png)
+
+#### 3. Halaman Kelola Kategori
+Menampilkan daftar kategori buku beserta fitur tambah, edit, dan hapus.
+
+![Kelola Kategori](Tugas05_dan_06/Perpustakaan_Tugas06/kelola-kategori.png)
+
+#### 4. Tambah Kategori
+Menampilkan proses penambahan kategori buku.
+
+![Tambah Kategori](Tugas05_dan_06/Perpustakaan_Tugas06/tambah-kategori.png)
+
+#### 5. Edit Kategori
+Menampilkan proses mengubah nama kategori.
+
+![Edit Kategori](Tugas05_dan_06/Perpustakaan_Tugas06/edit-kategori.png)
+
+#### 6. Validasi Hapus Kategori
+
+**Konfirmasi sebelum kategori dihapus:**
+
+![Konfirmasi Hapus Kategori](Tugas05_dan_06/Perpustakaan_Tugas06/konfirmasi-hapus-kategori.png)
+
+**Pesan ketika kategori masih digunakan oleh buku:**
+
+![Validasi Hapus Kategori](Tugas05_dan_06/Perpustakaan_Tugas06/validasi-hapus-kategori.png)
+
+### Kendala yang Dihadapi
+
+Saat memeriksa data kategori melalui phpMyAdmin, sempat terjadi kesalahan karena database dan tabel yang dibuka bukan database yang digunakan oleh aplikasi.
+
+**Penyelesaian:**
+1. Membuka phpMyAdmin.
+2. Memilih database `perpustakaan`.
+3. Membuka tabel `kategori`.
+4. Memastikan data kategori tersimpan pada database yang benar.
+
+### Kesimpulan
+
+Melalui praktikum ini, aplikasi pengelolaan data buku perpustakaan dikembangkan dengan menambahkan fitur pengurutan data buku dan pengelolaan kategori. Pengembangan ini bertujuan untuk mempermudah pengguna dalam mencari, mengurutkan, dan mengelola data buku serta kategori perpustakaan.
