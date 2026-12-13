@@ -1598,37 +1598,37 @@ Sistem juga melakukan pemeriksaan sebelum penghapusan. Jika kategori masih digun
 #### 1. Halaman Utama
 Menampilkan daftar buku yang tersimpan di database.
 
-![Halaman Utama](Tugas05_dan_06/Perpustakaan_Tugas06/halaman-utama(2).png)
+![Halaman Utama](Tugas05_dan_Tugas06/Perpustakaan_Tugas06/halaman-utama(2).png)
 
 #### 2. Pengurutan Data Buku
 Menampilkan pilihan pengurutan berdasarkan judul dan tahun terbit.
 
-![Pengurutan Buku](Tugas05_dan_06/Perpustakaan_Tugas06/pengurutan-buku.png)
+![Pengurutan Buku](Tugas05_dan_Tugas06/Perpustakaan_Tugas06/pengurutan-buku.png)
 
 #### 3. Halaman Kelola Kategori
 Menampilkan daftar kategori buku beserta fitur tambah, edit, dan hapus.
 
-![Kelola Kategori](Tugas05_dan_06/Perpustakaan_Tugas06/kelola-kategori.png)
+![Kelola Kategori](Tugas05_dan_Tugas06/Perpustakaan_Tugas06/kelola-kategori.png)
 
 #### 4. Tambah Kategori
 Menampilkan proses penambahan kategori buku.
 
-![Tambah Kategori](Tugas05_dan_06/Perpustakaan_Tugas06/tambah-kategori.png)
+![Tambah Kategori](Tugas05_dan_Tugas06/Perpustakaan_Tugas06/tambah-kategori.png)
 
 #### 5. Edit Kategori
 Menampilkan proses mengubah nama kategori.
 
-![Edit Kategori](Tugas05_dan_06/Perpustakaan_Tugas06/edit-kategori.png)
+![Edit Kategori](Tugas05_dan_Tugas06/Perpustakaan_Tugas06/edit-kategori.png)
 
 #### 6. Validasi Hapus Kategori
 
 **Konfirmasi sebelum kategori dihapus:**
 
-![Konfirmasi Hapus Kategori](Tugas05_dan_06/Perpustakaan_Tugas06/konfirmasi-hapus-kategori.png)
+![Konfirmasi Hapus Kategori](Tugas05_dan_Tugas06/Perpustakaan_Tugas06/konfirmasi-hapus-kategori.png)
 
 **Pesan ketika kategori masih digunakan oleh buku:**
 
-![Validasi Hapus Kategori](Tugas05_dan_06/Perpustakaan_Tugas06/validasi-hapus-kategori.png)
+![Validasi Hapus Kategori](Tugas05_dan_Tugas06/Perpustakaan_Tugas06/validasi-hapus-kategori.png)
 
 ### Kendala yang Dihadapi
 
