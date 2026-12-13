@@ -1253,18 +1253,18 @@ Tugas03_dan_Tugas04/
 ---
 
 
-# LAPORAN PRAKTIKUM PEMROGRAMAN BERBASIS WEB TUGAS 05
-## SISTEM PENGELOLAAN DATA BUKU PERPUSTAKAAN
+## LAPORAN PRAKTIKUM PEMROGRAMAN BERBASIS WEB TUGAS 05
+### SISTEM PENGELOLAAN DATA BUKU PERPUSTAKAAN
 
 ---
 
-## 1. Deskripsi Proyek
+### 1. Deskripsi Proyek
 
 Sistem Pengelolaan Data Buku Perpustakaan merupakan aplikasi berbasis web yang dibuat menggunakan PHP dan MySQL. Aplikasi ini bertujuan untuk membantu proses pengelolaan data buku, mulai dari menambahkan, menampilkan, mengubah, menghapus, hingga mencari data buku.
 
 Aplikasi dijalankan menggunakan XAMPP sebagai server lokal dan dibuat menggunakan Visual Studio Code sebagai editor kode.
 
-## 2. Tujuan Pembuatan
+### 2. Tujuan Pembuatan
 
 1. Memahami penerapan PHP dan MySQL dalam pengembangan aplikasi web.
 2. Mempraktikkan operasi CRUD (Create, Read, Update, Delete).
@@ -1272,7 +1272,7 @@ Aplikasi dijalankan menggunakan XAMPP sebagai server lokal dan dibuat menggunaka
 4. Memahami penggunaan query SQL untuk mengelola data.
 5. Membuat tampilan aplikasi web yang sederhana dan mudah digunakan.
 
-## 3. Teknologi yang Digunakan
+### 3. Teknologi yang Digunakan
 
 | Teknologi | Kegunaan |
 |---|---|
@@ -1283,7 +1283,7 @@ Aplikasi dijalankan menggunakan XAMPP sebagai server lokal dan dibuat menggunaka
 | XAMPP | Menjalankan server lokal |
 | Visual Studio Code | Menulis dan mengelola kode program |
 
-## 4. Struktur Folder
+### 4. Struktur Folder
 
 ```text
 perpustakaan/
@@ -1303,7 +1303,7 @@ perpustakaan/
     └── validasi-stok.png
 ```
 
-## 5. Database
+### 5. Database
 
 **Nama database:** `perpustakaan`
 
@@ -1321,31 +1321,31 @@ Struktur tabel yang digunakan:
 | kategori | VARCHAR(50) | Kategori buku |
 | stok | INT | Jumlah stok buku |
 
-## 6. Fitur Aplikasi
+### 6. Fitur Aplikasi
 
-### A. Tambah Data Buku
+#### A. Tambah Data Buku
 Digunakan untuk memasukkan data buku baru ke dalam database melalui formulir yang tersedia.
 
-### B. Tampilkan Data Buku
+#### B. Tampilkan Data Buku
 Digunakan untuk menampilkan seluruh data buku yang telah tersimpan dalam database.
 
-### C. Edit Data Buku
+#### C. Edit Data Buku
 Digunakan untuk mengubah informasi buku yang sudah tersimpan.
 
-### D. Hapus Data Buku
+#### D. Hapus Data Buku
 Digunakan untuk menghapus data buku dari database. Sistem menampilkan konfirmasi sebelum proses penghapusan dilakukan.
 
-### E. Pencarian Buku
+#### E. Pencarian Buku
 Digunakan untuk mencari data buku berdasarkan judul atau nama penulis.
 
-### F. Validasi Stok
+#### F. Validasi Stok
 Digunakan untuk mencegah pengguna memasukkan jumlah stok buku dengan nilai negatif.
 
-## 7. Modifikasi yang Dilakukan
+### 7. Modifikasi yang Dilakukan
 
 Pada aplikasi ini dilakukan dua modifikasi untuk menambahkan fungsi dan meningkatkan validasi data.
 
-### A. Menambahkan Fitur Pencarian
+#### A. Menambahkan Fitur Pencarian
 
 Modifikasi pertama adalah menambahkan fitur pencarian berdasarkan judul atau nama penulis buku.
 
@@ -1372,7 +1372,7 @@ if ($keyword !== '') {
 }
 ```
 
-### B. Menambahkan Validasi Stok
+#### B. Menambahkan Validasi Stok
 
 Modifikasi kedua adalah menambahkan validasi agar jumlah stok buku tidak boleh bernilai negatif.
 
@@ -1390,80 +1390,80 @@ if ($stok < 0) {
 
 Dengan validasi tersebut, data stok yang bernilai negatif akan ditolak sebelum disimpan atau diperbarui.
 
-### C. Perbandingan Sebelum dan Sesudah Modifikasi
+#### C. Perbandingan Sebelum dan Sesudah Modifikasi
 
 | No. | Fitur | Sebelum Modifikasi | Setelah Modifikasi |
 |---|---|---|---|
 | 1 | Pencarian Buku | Belum tersedia fitur pencarian khusus. | Pengguna dapat mencari buku berdasarkan judul atau nama penulis. |
 | 2 | Validasi Stok | Belum tersedia validasi khusus untuk mencegah stok negatif. | Sistem menolak input stok dengan nilai kurang dari 0. |
 
-## 8. Penjelasan Lima Bagian Kode Penting
+### 8. Penjelasan Lima Bagian Kode Penting
 
-### 1. Koneksi Database
+#### 1. Koneksi Database
 
 **File: `koneksi.php`**
 
 Bagian ini digunakan untuk menghubungkan aplikasi PHP dengan database MySQL. Program memeriksa apakah koneksi berhasil. Jika koneksi gagal, pesan kesalahan akan ditampilkan.
 
-### 2. Menampilkan Data Buku
+#### 2. Menampilkan Data Buku
 
 **File: `index.php`**
 
 Bagian ini menggunakan query `SELECT` untuk mengambil data buku dari database dan menampilkannya dalam bentuk tabel.
 
-### 3. Formulir Tambah Data
+#### 3. Formulir Tambah Data
 
 **File: `create.php`**
 
 Bagian ini berisi formulir untuk memasukkan informasi buku, seperti judul, penulis, penerbit, tahun terbit, kategori, dan stok.
 
-### 4. Menyimpan Data Buku
+#### 4. Menyimpan Data Buku
 
 **File: `store.php`**
 
 Bagian ini menggunakan query `INSERT` untuk menyimpan data buku baru ke dalam database. Program juga menggunakan `prepare()` dan `bind_param()` untuk mengirimkan parameter ke query SQL.
 
-### 5. Validasi Data
+#### 5. Validasi Data
 
 **File: `store.php` dan `update.php`**
 
 Bagian ini digunakan untuk memeriksa data sebelum disimpan atau diperbarui. Salah satu validasi yang diterapkan adalah memastikan jumlah stok tidak kurang dari nol.
 
-## 9. Dokumentasi Tampilan Aplikasi
+### 9. Dokumentasi Tampilan Aplikasi
 
 Dokumentasi berikut menampilkan hasil akhir aplikasi setelah fitur CRUD, pencarian, dan validasi stok diterapkan.
 
-### A. Tampilan Halaman Utama
+#### A. Tampilan Halaman Utama
 
 Halaman utama menampilkan daftar buku yang tersimpan di dalam database.
 
-![Halaman Utama](screenshots/halaman-utama.png)
+![Halaman Utama](Tugas05_dan_Tugas06/Perpustakaan/halaman-utama.png)
 
-### B. Tampilan Formulir Tambah Buku
+#### B. Tampilan Formulir Tambah Buku
 
 Halaman ini digunakan untuk memasukkan data buku baru.
 
-![Form Tambah Buku](screenshots/tambah-buku.png)
+![Form Tambah Buku](Tugas05_dan_Tugas06/Perpustakaan/tambah-buku.png)
 
-### C. Tampilan Formulir Edit Buku
+#### C. Tampilan Formulir Edit Buku
 
 Halaman ini digunakan untuk mengubah informasi buku yang telah tersimpan.
 
-![Form Edit Buku](screenshots/edit-buku.png)
+![Form Edit Buku](Tugas05_dan_Tugas06/Perpustakaan/edit-buku.png)
 
-### D. Tampilan Fitur Pencarian
+#### D. Tampilan Fitur Pencarian
 
 Fitur pencarian digunakan untuk menemukan buku berdasarkan judul atau nama penulis.
 
-![Pencarian Buku](screenshots/pencarian-buku.png)
+![Pencarian Buku](Tugas05_dan_Tugas06/Perpustakaan/pencarian-buku.png)
 
-### E. Tampilan Validasi Stok
+#### E. Tampilan Validasi Stok
 
 Validasi stok digunakan untuk mencegah pengguna memasukkan jumlah stok negatif.
 
-![Validasi Stok](screenshots/validasi-stok.png)
+![Validasi Stok](Tugas05_dan_Tugas06/Perpustakaan/validasi-stok.png)
 
-## 10. Pengujian Aplikasi
+### 10. Pengujian Aplikasi
 
 Pengujian dilakukan untuk memastikan setiap fitur aplikasi berjalan sesuai dengan fungsinya.
 
@@ -1476,26 +1476,26 @@ Pengujian dilakukan untuk memastikan setiap fitur aplikasi berjalan sesuai denga
 | 5 | Mencari buku | Data tampil sesuai kata kunci |
 | 6 | Memasukkan stok negatif | Sistem menolak data |
 
-## 11. Kesalahan yang Ditemukan dan Perbaikan
+### 11. Kesalahan yang Ditemukan dan Perbaikan
 
 Saat proses pengembangan aplikasi, ditemukan kesalahan pada penulisan parameter `bind_param()`.
 
-### Penyebab
+#### Penyebab
 
 Kesalahan terjadi karena tipe data yang dituliskan pada `bind_param()` tidak sesuai dengan jumlah dan urutan variabel yang dikirimkan ke query SQL.
 
-### Langkah Perbaikan
+#### Langkah Perbaikan
 
 1. Memeriksa kembali query SQL yang digunakan.
 2. Memastikan jumlah parameter sesuai dengan jumlah variabel.
 3. Menyesuaikan tipe data setiap variabel, seperti `s` untuk string dan `i` untuk integer.
 4. Menjalankan kembali program untuk memastikan proses penyimpanan dan perubahan data berjalan dengan benar.
 
-### Hasil Perbaikan
+#### Hasil Perbaikan
 
 Setelah penulisan parameter `bind_param()` disesuaikan, proses penambahan dan perubahan data buku dapat berjalan dengan benar.
 
-## 12. Kesimpulan
+### 12. Kesimpulan
 
 Berdasarkan hasil pembuatan aplikasi Sistem Pengelolaan Data Buku Perpustakaan, aplikasi ini menerapkan operasi CRUD menggunakan PHP dan MySQL.
 
