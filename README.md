@@ -1598,7 +1598,7 @@ Sistem juga melakukan pemeriksaan sebelum penghapusan. Jika kategori masih digun
 #### 1. Halaman Utama
 Menampilkan daftar buku yang tersimpan di database.
 
-![Halaman Utama](Tugas05_dan_Tugas06/Perpustakaan_Tugas06/halaman-utama(2).png)
+![Halaman Utama](Tugas05_dan_Tugas06/Perpustakaan_Tugas06/halaman-utama.png)
 
 #### 2. Pengurutan Data Buku
 Menampilkan pilihan pengurutan berdasarkan judul dan tahun terbit.
